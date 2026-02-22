@@ -1,0 +1,18 @@
+# Application Configuration Template
+# Copy this file to application.properties and fill in your actual values
+# Command: cp src/main/resources/application.properties.example src/main/resources/application.properties
+
+spring.application.name=gallerist
+
+# Database Configuration
+spring.datasource.url=jdbc:postgresql://localhost:5432/postgres
+spring.jpa.properties.hibernate.default_schema=gallerist
+spring.datasource.username=postgres
+spring.datasource.password=YOUR_PASSWORD_HERE
+
+# JPA/Hibernate Configuration
+# create and drop table, good for testing, production set to none or comment it
+# Once create yap, tablo olustuktan sonra update
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true
