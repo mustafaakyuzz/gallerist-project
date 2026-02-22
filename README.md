@@ -6,7 +6,6 @@ A secure car gallery management system built with Spring Boot and JWT authentica
 
 - [Features](#-features)
 - [Technologies](#-technologies)
-- [Getting Started](#-getting-started)
 - [API Documentation](#-api-documentation)
 - [Project Structure](#-project-structure)
 - [Usage](#-usage)
