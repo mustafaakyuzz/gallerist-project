@@ -177,17 +177,17 @@ The project uses `spring.jpa.hibernate.ddl-auto=update` setting. Tables are auto
 
 The application creates the following tables in the `gallerist` schema:
 
-| Table | Description | Size |
-|-------|-------------|------|
-| **account** | Customer account and balance information | 32K |
-| **address** | Customer address details | 32K |
-| **car** | Vehicle inventory and details | 32K |
-| **customer** | Customer information | 64K |
-| **gallerist** | Gallery information | 48K |
-| **gallerist_car** | Relationship between galleries and cars | 40K |
-| **refresh_token** | JWT refresh tokens for authentication | 24K |
-| **saled_car** | Sold vehicle records and transactions | 40K |
-| **user** | System users and credentials | 32K |
+| Table | Description |
+|-------|-------------|
+| **account** | Customer account and balance information |
+| **address** | Customer address details |
+| **car** | Vehicle inventory and details |
+| **customer** | Customer information |
+| **gallerist** | Gallery information |
+| **gallerist_car** | Relationship between galleries and cars |
+| **refresh_token** | JWT refresh tokens for authentication |
+| **saled_car** | Sold vehicle records and transactions |
+| **user** | System users and credentials |
 
 All tables are created in the `gallerist` schema within the `postgres` database.
 
@@ -198,11 +198,5 @@ All tables are created in the `gallerist` schema within the `postgres` database.
 3. Commit your changes (`git commit -m 'feat: Add amazing feature'`)
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
-
-## 📝 License
-
-This project is licensed under the [MIT License](LICENSE).
-
----
 
 ⭐ If you like this project, please give it a star!
